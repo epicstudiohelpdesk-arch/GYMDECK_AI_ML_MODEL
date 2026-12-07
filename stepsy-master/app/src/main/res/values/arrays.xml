@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme -->
+    <string-array name="theme_entries">
+        <item>@string/preference_system</item>
+        <item>@string/theme_light</item>
+        <item>@string/theme_dark</item>
+    </string-array>
+
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <!-- Date Format -->
+    <string-array name="date_format_options">
+        <item>2012-12-31</item>
+        <item>31.12.2012</item>
+        <item>12/31/2012</item>
+        <item>31/12/2012</item>
+        <item>31-12-2012</item>
+    </string-array>
+    <string-array name="date_format_values">
+        <item>yyyy-MM-dd</item>
+        <item>dd.MM.yyyy</item>
+        <item>MM/dd/yyyy</item>
+        <item>dd/MM/yyyy</item>
+        <item>dd-MM-yyyy</item>
+    </string-array>
+
+    <!-- Weekdays -->
+    <string-array name="weekdays">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="weekdays_values">
+        <item>"1"</item> <!-- SUNDAY -->
+        <item>"2"</item> <!-- MONDAY -->
+        <item>"7"</item> <!-- SATURDAY -->
+    </string-array>
+
+    <!-- Unit System -->
+    <string-array name="unit_system_entries">
+        <item>Metric</item>
+        <item>Imperial</item>
+    </string-array>
+    <string-array name="unit_system_values">
+        <item>metric</item>
+        <item>imperial</item>
+    </string-array>
+
+    <!-- Languages -->
+    <string-array name="language_names">
+        <item>@string/preference_system</item>
+        <item>Arabic (العربية)</item>
+        <item>България</item>
+        <item>বাংলা</item>
+        <item>Deutsch</item>
+        <item>English</item>
+        <item>Español</item>
+        <item>Français</item>
+        <item>Italiano</item>
+        <item>Nederlands</item>
+        <item>Polski</item>
+        <item>Россия</item>
+        <item>Svenska</item>
+        <item>Türkçe</item>
+        <item>中文（中国）</item>
+    </string-array>
+
+    <string-array name="language_values">
+        <item>system</item>
+	<item>ar</item>
+	<item>bg</item>
+	<item>bn</item>
+	<item>de</item>
+	<item>en</item>
+	<item>es</item>
+	<item>fr</item>
+	<item>it</item>
+	<item>nl</item>
+	<item>pl</item>
+	<item>ru</item>
+	<item>sv</item>
+	<item>tr</item>
+	<item>zh</item>
+    </string-array>
+
+    <!-- Backup Frequency -->
+    <string-array name="backup_frequency_entries">
+        <item>Disabled</item>
+        <item>Daily</item>
+        <item>Every 2 days</item>
+        <item>Every 3 days</item>
+        <item>Weekly</item>
+        <item>Every 2 weeks</item>
+        <item>Monthly</item>
+    </string-array>
+
+    <string-array name="backup_frequency_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+        <item>14</item>
+        <item>30</item>
+    </string-array>
+</resources>
